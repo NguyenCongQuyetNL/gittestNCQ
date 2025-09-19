@@ -1,0 +1,53 @@
+
+.place_seach{
+    
+
+}
+.bseach{
+
+}
+  
+.div-seach{
+    object-position: top;
+}
+.image{
+    object-fit:contain;
+    margin-top:50px;
+    border-radius:20px;
+}
+.subject1{
+    font-family:"Roboto", "Arial", sans-serif;
+    margin-bottom:8px;
+    font-weight: 500px;
+
+}
+.name-chanel{
+    font-family:"Roboto", "Arial", sans-serif ;
+    font-weight:200 ;
+    display:block;
+}
+.image-avatar{
+    width: 30px;
+    height:30px;
+    border-radius: 50px;
+    margin-right:10px;
+    margin-top:20px;
+    vertical-align: top ;
+    display:inline-block;
+    
+}
+.div-infor{
+    display:inline-block; 
+}
+.div-first{
+    display: inline-block;
+    margin-right:20px;
+}
+.div-next1{
+    display:inline-block;
+    margin-right:20px;
+}
+.div-next2{
+    display:inline-block;
+    margin-right:20px;
+}
